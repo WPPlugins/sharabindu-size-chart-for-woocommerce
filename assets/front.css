@@ -1,0 +1,27 @@
+.sscw-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.sscw-open{display:inline-flex;align-items:center;gap:6px;cursor:pointer;line-height:1.3;text-decoration:none}
+.sscw-open.sscw-btn{padding:9px 18px;border:1px solid currentColor;border-radius:4px;background:transparent}
+.sscw-open.sscw-lnk{text-decoration:underline}
+.sscw-open svg{flex:none}
+.sscw-modal{position:fixed;inset:0;z-index:999999;display:none;align-items:center;justify-content:center}
+.sscw-modal.is-open{display:flex}
+.sscw-overlay{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.sscw-dialog{position:relative;box-sizing:border-box;background:#fff;color:#222;width:var(--sscw-w,700px);max-width:94vw;max-height:90vh;overflow:auto;padding:28px;border-radius:6px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.sscw-size-small{--sscw-w:480px}.sscw-size-medium{--sscw-w:700px}.sscw-size-large{--sscw-w:960px}
+.sscw-pos-left{justify-content:flex-start}
+.sscw-pos-right{justify-content:flex-end}
+.sscw-pos-left .sscw-dialog,.sscw-pos-right .sscw-dialog{height:100vh;max-height:100vh;border-radius:0}
+.sscw-close{position:absolute;top:10px;inset-inline-end:12px;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:#f0f0f0;color:#333;font-size:22px;line-height:32px;cursor:pointer}
+.sscw-close:hover{background:#d85050;color:#fff}
+.sscw-title{margin:0 0 16px;margin-inline-end:40px}
+.sscw-table-wrap{overflow-x:auto;margin-bottom:18px}
+.sscw-table{width:100%;border-collapse:collapse;text-align:center;margin:0;font-size:var(--sscw-fs,14px)}
+.sscw-table th{background:var(--sscw-head-bg,#000);color:var(--sscw-head-color,#fff)}
+.sscw-table tbody tr:nth-child(even) td{background:var(--sscw-even,#fff)}
+.sscw-table tbody tr:nth-child(odd) td{background:var(--sscw-odd,#f4f4f4)}
+.sscw-table th,.sscw-table td{padding:10px 12px;border:1px solid #ddd}
+.sscw-section-title{margin:18px 0 8px}
+.sscw-note{font-size:.9em;opacity:.8;margin:0}
+body.sscw-lock{overflow:hidden}
+@media(max-width:600px){.sscw-dialog{padding:20px 14px}}
+[dir="rtl"] .sscw-table td,[dir="rtl"] .sscw-table th{unicode-bidi:plaintext}
